@@ -1,8 +1,8 @@
-FROM tomcat:9.0-jdk11-temurin-noble
+FROM tomcat:11-jdk21-temurin
 RUN apt-get update \
   && apt-get install -y cron wget unzip
 
-ARG VERSION=2.6.23
+ARG VERSION=2.6.24
 
 ENV RELEASE=https://github.com/voyanttools/VoyantServer/releases/download/$VERSION/VoyantServer.zip
 
