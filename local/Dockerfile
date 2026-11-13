@@ -1,4 +1,4 @@
-FROM tomcat:9.0-jdk11-temurin-noble
+FROM tomcat:11-jdk21-temurin
 RUN apt-get update \
   && apt-get install -y cron wget unzip
 
